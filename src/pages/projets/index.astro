@@ -10,7 +10,7 @@ import projects from '../../database/projects.json';
 		{projects.map((project) => (
 			<li class="rounded border-2">
 				<a class="flex flex-col gap-2" href={`/projets/${project.slug}`}>
-					<img class="image-cover h-20 w-full" src={project.image} alt={project.name} />
+					<img class="image-cover h-30 w-full" src={project.image} alt={project.name} />
 					<h2 class="text-1xl font-bold text-black px-5">{project.name}</h2>
 					<p class="text-teal-800 px-5">{project.description}</p>
 				</a>
