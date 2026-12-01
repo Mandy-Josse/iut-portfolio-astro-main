@@ -1,0 +1,20 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import projects from '../../database/projects.json';
+---
+
+<Layout title="Projets - Mon portfolio" class="flex flex-col gap-10">
+	<h1 class="text-2xl font-bold text-teal-800 ">Mes projets</h1>
+
+	<ul class="grid gap-4 sm:grid-cols-3">
+		{projects.map((project) => (
+			<li class="rounded border-2">
+				<a class="flex flex-col gap-2" href={`/projets/${project.slug}`}>
+					<img class="image-cover h-20 w-full" src={project.image} alt={project.name} />
+					<h2 class="text-1xl font-bold text-black px-5">{project.name}</h2>
+					<p class="text-teal-800 px-5">{project.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
+</Layout>

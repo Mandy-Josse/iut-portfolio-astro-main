@@ -1,0 +1,23 @@
+[
+    {
+        "slug": "reverie",
+        "name": "Reverie",
+        "description": "Projet sur roblox",
+        "image": "/assets/Rev.png",
+        "technologies": ["Lua", "Blender"]
+    },
+    {
+        "slug": "toise",
+        "name": "Toise",
+        "description": "Projet de réalisation d'une toise de taille 3 feuillesA4 de haut pour le théatre jean lurçat d'Aubusson",
+        "image": "/assets/Toise.png",
+        "technologies": ["Photoshop"]
+    },
+    {
+        "slug": "silksongshop",
+        "name": "Silksong Shop",
+        "description": "Projet de shop vente d'objets 3D de l'univers de Hollow Knight Silksong.",
+        "image": "/assets/SSS.png",
+        "technologies": ["PHP", "MySQL", "Wordpress", "Blender"]
+    }
+]

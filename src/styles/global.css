@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@layer base {
+    a {
+        color: teal-500;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+
+    button {
+        @apply p-2 px-5 border-1 bg-teal-200 rounded border-teal-800
+
+    }
+}
+
+
